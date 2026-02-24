@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./menu.css">
+    <link rel="stylesheet" href="./students.css">
+    <link rel="stylesheet" href="./tasks.css">
+</head>
+
+<body>
+    
+    <section class="menu">
+        <button class="btn-students">Добавить студента</button>
+        <button class="btn-tasks">Задание для студентов</button>
+    </section>
+
+    <section class="tasks">
+        <div class="tasks__actual">
+            <h2 class="tasks__actual-text">Лист заданий</h2>
+            <!-- <p class="tasks__actual-title">2</p>
+            <p class="tasks__actuall-description">2</p>
+            <button class="students__actual-del">Удалить задание</button> -->
+        </div>
+        <div class="tasks__add">
+            <h2 class="tasks__add-text">Добавление задания</h2>
+            <input class="tasks__add-name" type="text" placeholder="Название задания">
+            <input class="tasks__add-description" type="text" placeholder="Описание задания">
+            <button class="tasks__add-btn" onclick="addtasks()">Добавить задание</button>
+        </div>
+
+    </section>
+    <section class="students">
+        <div class="students__actual">
+            <h2 class="students__actual-text">Лист студентов</h2>
+        </div>
+        <div class=" students__add">
+                <h2 class="students__add-text">Добавление студента</h2>
+                <input class="students__add-name" type="text" placeholder="Имя">
+                <input class="students__add-surname" type="text" placeholder="Фамилия">
+                <input class="students__add-number" type="text" placeholder="+7(999)-999-99-99">
+                <button class="students__add-btn" onclick="addstudents()">Добавить cтудента</button>
+            </div>
+
+    </section>
+
+
+    <script src="./students.js"></script>
+    <script src="./tasks.js"></script>
+</body>
+
+</html>
